@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stanislav — AI Video Creator</title>
+<meta name="description" content="AI video creator with a marketing background: AI short films, trailers, ad creatives, 3D and motion design.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stanislav — AI Video Creator">
+<meta property="og:description" content="AI short films, trailers and ad creatives: script, characters, generation, edit and sound.">
+<meta property="og:image" content="/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1012">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1012;--p:#17181c;--p2:#1f2026;--ink:#f3efe8;--mut:#a8a49c;--ac:#ff5b3a;--ln:#2a2b31}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.05;margin:0;font-weight:700}
+a{color:inherit}img,video{max-width:100%;display:block}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+html[data-l=en] .ua,html[data-l=ua] .en{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--ac);color:#140804;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.g{background:transparent;color:var(--ink);border:1px solid var(--ln)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:Unbounded,Inter,sans-serif;font-size:17px;margin-right:auto}
+nav a.l{text-decoration:none;color:var(--mut);font-size:15px}nav a.l:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--ln);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;color:var(--mut);font:600 13px Inter;padding:8px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:700px){nav a.l{display:none}}
+</style>
+<nav><div class="in">
+  <b>Stanislav</b>
+  <a class="l" href="#video"><span class="en">Video</span><span class="ua">Відео</span></a>
+  <a class="l" href="#static"><span class="en">Static</span><span class="ua">Статика</span></a>
+  <a class="l" href="#contact"><span class="en">Contact</span><span class="ua">Контакти</span></a>
+  <div class="lang" role="group" aria-label="Language"><button id="lEn" aria-pressed="true">EN</button><button id="lUa" aria-pressed="false">UA</button></div>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,62px)}
+.hero p.l{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:34em;margin:22px 0 28px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.ph{position:relative;justify-self:center;width:min(100%,340px);aspect-ratio:9/16;border-radius:34px;padding:10px;background:#050506;box-shadow:0 0 0 1px #33343a,0 40px 90px -30px #ff5b3a55}
+.ph video{width:100%;height:100%;object-fit:cover;border-radius:26px}
+.ph small{position:absolute;left:24px;bottom:22px;font-size:13px;background:#000a;padding:5px 11px;border-radius:999px}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.ph{width:min(78vw,320px)}}
+</style>
+<header class="band"><div class="in hero">
+  <div>
+    <h1><span class="en">AI videos that stop the scroll.</span><span class="ua">AI-відео, які зупиняють скрол.</span></h1>
+    <p class="l"><span class="en">I’m Stanislav, an AI video creator with a marketing background. I make short films, trailers and ad creatives with AI: script, characters, generation, edit and sound.</span><span class="ua">Я Станіслав, AI Video Creator, який розуміється на маркетингу. Роблю короткі фільми, трейлери й рекламні креативи з AI: сценарій, персонажі, генерація, монтаж і звук.</span></p>
+    <div class="row">
+      <a class="btn" href="#video"><span class="en">See the work</span><span class="ua">Дивитися роботи</span></a>
+      <a class="btn g" href="https://t.me/stan1sl0v">Telegram @stan1sl0v</a>
+    </div>
+  </div>
+  <div class="ph"><video src="media/fresh_tracks.mp4" poster="media/img/p_fresh_tracks.jpg" autoplay muted loop playsinline></video><small>FRESH TRACKS · AI short</small></div>
+</div></header>
+
+<style>
+.hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:34px}
+.hd h2{font-size:clamp(30px,3.6vw,46px)}.hd p{color:var(--mut);max-width:36em;margin:0}
+.vg{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 22px}
+.vc .fr{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--p);border:1px solid var(--ln)}
+.vc video{width:100%;height:100%;object-fit:cover}
+.vc .tag{position:absolute;top:12px;left:12px;font-size:12px;font-weight:600;background:var(--ac);color:#140804;padding:4px 10px;border-radius:999px}
+.vc h3{font-size:19px;margin:16px 0 6px}
+.vc p{margin:0 0 10px;color:var(--mut);font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:6px}.tools i{font-style:normal;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--p2);color:#d9d4cc}
+.vc.big{grid-column:span 2}.vc.big .fr{aspect-ratio:auto}
+.vc.big .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.vc.big .two .fr{aspect-ratio:9/16}
+@media(max-width:600px){.vc.big{grid-column:auto}}
+</style>
+<section class="band" id="video"><div class="in">
+  <div class="hd">
+    <h2><span class="en">Video creatives</span><span class="ua">Відеокреативи</span></h2>
+    <p><span class="en">All vertical 9:16, made for Reels, TikTok and Meta placements. Tap a video to play it with sound.</span><span class="ua">Усе вертикальне 9:16, під Reels, TikTok і Meta. Натисни на відео, щоб увімкнути зі звуком.</span></p>
+  </div>
+  <div class="vg">
+    <article class="vc"><div class="fr"><video src="media/fresh_tracks.mp4" poster="media/img/p_fresh_tracks.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>FRESH TRACKS</h3>
+      <p><span class="en">A 25-second survival thriller shot like rescue footage. A mountain rescuer ignores the order to turn back, digs a hiker out of the snow, and then she asks who is behind him. Characters and locations were generated separately and combined only in the video model: three clips with spoken dialogue. The second line of footprints was drawn in code and tracked to the drone shot.</span><span class="ua">25-секундний трилер про виживання, знятий як хроніка рятувальників. Рятувальник не слухає наказу вертатись, відкопує зі снігу туристку, а вона питає, хто стоїть у нього за спиною. Персонажі й локації згенеровані окремо і поєднані лише у відеомоделі: три кліпи з репліками. Другий ланцюжок слідів намальовано кодом і прив’язано до руху дрона.</span></p>
+      <div class="tools"><i>ChatGPT</i><i>Wan 3.0</i><i>Python</i><i>Sound design</i></div></article>
+
+    <article class="vc big">
+      <div class="two">
+        <div class="fr"><video src="media/say_no_first.mp4" poster="media/img/p_say_no_first.jpg" controls preload="none" playsinline></video><span class="tag"><span class="en">Live-action look</span><span class="ua">Як зйомка</span></span></div>
+        <div class="fr"><video src="media/say_no_first_anime.mp4" poster="media/img/p_say_no_first_anime.jpg" controls preload="none" playsinline></video><span class="tag"><span class="en">Anime look</span><span class="ua">Аніме</span></span></div>
+      </div>
+      <h3>SAY NO FIRST</h3>
+      <p><span class="en">A runaway bride crosses a wheat field to the person she really loves. A 10-second romance told in two lines and made in two styles, photoreal and anime. The movement and camera path were blocked in Blender first.</span><span class="ua">Наречена тікає з весілля через пшеничне поле до тієї, кого справді кохає. 10-секундна романтика на дві репліки у двох стилях: фотореалізм і аніме. Рух і шлях камери спершу сплановані в Blender.</span></p>
+      <div class="tools"><i>ChatGPT</i><i>Blender</i><i>AI video</i></div></article>
+
+    <article class="vc big">
+      <div class="two">
+        <div class="fr"><video src="media/kept_the_ring.mp4" poster="media/img/p_kept_the_ring.jpg" controls preload="none" playsinline></video><span class="tag"><span class="en">Night storm</span><span class="ua">Нічна злива</span></span></div>
+        <div class="fr"><video src="media/kept_the_ring_sunrise.mp4" poster="media/img/p_kept_the_ring_sunrise.jpg" controls preload="none" playsinline></video><span class="tag"><span class="en">Golden light</span><span class="ua">Золоте світло</span></span></div>
+      </div>
+      <h3>YOU KEPT THE RING</h3>
+      <p><span class="en">Two exes in a parked car, a hand on the door and a ring that gives everything away. One 10-second scene in two versions of light and place, cut a breath before the kiss.</span><span class="ua">Дві колишні в припаркованій машині, рука на дверях і каблучка, яка все видає. Одна 10-секундна сцена у двох варіантах світла й місця, з обривом за мить до поцілунку.</span></p>
+      <div class="tools"><i>ChatGPT</i><i>AI video</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/everything_planned.mp4" poster="media/img/p_everything_planned.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>EVERYTHING PLANNED</h3>
+      <p><span class="en">A 6-second comedy on a misty lake: she planned the perfect trip, and the oars stayed on the dock. Setup, look and punchline in three shots.</span><span class="ua">6-секундна комедія на туманному озері: вона спланувала ідеальну прогулянку, а весла лишились на причалі. Завʼязка, погляд і жарт у трьох кадрах.</span></p>
+      <div class="tools"><i>ChatGPT</i><i>AI video</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/hate_you.mp4" poster="media/img/p_hate_you.jpg" controls preload="none" playsinline></video><span class="tag"><span class="en">Style study</span><span class="ua">Проба стилю</span></span></div>
+      <h3>I HATE YOU</h3>
+      <p><span class="en">A 7-second short-drama study: an argument in a car in the rain that ends in a kiss. The scene and dialogue come from a studio’s sample prompt; characters and generation are mine.</span><span class="ua">7-секундна проба в стилі коротких драм: сварка в машині під дощем, яка закінчується поцілунком. Сцена й репліки взяті зі зразка промпту студії, персонажі та генерація мої.</span></p>
+      <div class="tools"><i>ChatGPT</i><i>AI video</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/bad_day.mp4" poster="media/img/p_bad_day.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>BAD DAY FOR A ROBBERY</h3>
+      <p><span class="en">A 43-second crime comedy. Four robbers in rubber animal masks storm a bank, and the only person left standing is their leader’s third-grade teacher, who corrects his grammar. Ten image-to-video shots with spoken dialogue, two shots animated in code, and an original score that stops dead for every joke.</span><span class="ua">43-секундна кримінальна комедія. Четверо грабіжників у гумових масках тварин вриваються в банк, а стояти лишається тільки вчителька їхнього ватажка з третього класу, яка виправляє йому граматику. Десять кадрів image-to-video з репліками, два кадри, оживлені кодом, і власна музика, що завмирає на кожному жарті.</span></p>
+      <div class="tools"><i>Gemini</i><i>HappyWan</i><i>Python</i><i>Sound design</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/last_train.mp4" poster="media/img/p_last_train.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>THE LAST TRAIN</h3>
+      <p><span class="en">A 41-second mystery drama. Once every winter, a night train stops at a station that burned down in 1962, and tonight the ticket carries Nora’s name. Ten image-to-video shots with spoken dialogue, a narrator, a camera that flies from the mountains to her window, and a cut to black mid-step.</span><span class="ua">41-секундна містична драма. Раз на зиму нічний потяг зупиняється на станції, яка згоріла в 1962 році, і цього разу квиток виписано на Нору. Десять кадрів image-to-video з репліками, оповідач, камера, що долітає з гір до її вікна, і обрив посеред кроку.</span></p>
+      <div class="tools"><i>Gemini</i><i>HappyWan</i><i>ElevenLabs</i><i>Python</i><i>Sound design</i></div>
+      <p style="font-size:12px;margin:10px 0 0"><span class="en">Music</span><span class="ua">Музика</span>: ‘Signal to Noise’ by <a href="https://www.scottbuckley.com.au">Scott Buckley</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <span class="en">Sounds</span><span class="ua">Звуки</span>: kangaroovindaloo, YleArkisto, WeenyBeany (Freesound, CC BY 4.0). <span class="en">Edited for the film.</span><span class="ua">Змонтовано під ролик.</span></p></article>
+
+    <article class="vc"><div class="fr"><video src="media/seven_seconds.mp4" poster="media/img/p_seven_seconds.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>SEVEN SECONDS</h3>
+      <p><span class="en">A 54-second sci-fi action short. Mara’s watch rewinds seven seconds, and she has lost her brother 411 times. On attempt 412 he remembers. Camera angles were planned in Blender first, then eleven image-to-video clips with spoken dialogue and five shots animated in code, a voice-over and a cliffhanger ending.</span><span class="ua">54-секундний фантастичний екшен. Годинник Мари відмотує сім секунд, і вона вже 411 разів втратила брата. На 412-й спробі він усе пам’ятає. Ракурси спершу сплановані в Blender, далі одинадцять кліпів image-to-video з репліками та п’ять кадрів, оживлених кодом, закадровий голос і обрив на найцікавішому.</span></p>
+      <div class="tools"><i>Blender</i><i>HappyWan</i><i>Python</i><i>Sound design</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/until_he_melts.mp4" poster="media/img/p_until_he_melts.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>UNTIL HE MELTS</h3>
+      <p><span class="en">A 53-second dark romantic fantasy trailer. Everyone the winter king touches freezes, except the girl sent to him instead of her sister, and her warmth is killing him. Ten image-to-video scenes, four shots animated in code, a voice-over, and a story told through unusual camera angles.</span><span class="ua">53-секундний трейлер темного романтичного фентезі. Кожен, кого торкається король зими, замерзає, крім дівчини, яка прийшла замість сестри, і її тепло його вбиває. Десять сцен image-to-video, чотири кадри, оживлені кодом, закадровий голос та історія, розказана незвичними ракурсами.</span></p>
+      <div class="tools"><i>Gemini</i><i>HappyWan</i><i>ElevenLabs</i><i>Python</i><i>Sound design</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/dont_let_her_in.mp4" poster="media/img/p_dont_let_her_in.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>DON’T LET HER IN</h3>
+      <p><span class="en">A 64-second horror thriller trailer. A missing daughter comes home after six years, and then the phone rings: it’s her. Three consistent characters, ten image-to-video scenes with dialogue, and detail shots made in code. Story, edit, subtitles and sound mix cut to the action.</span><span class="ua">64-секундний трейлер горор-трилера. Зникла донька повертається через шість років, і тут дзвонить телефон: це вона. Три персонажі з єдиним образом, десять сцен image-to-video з репліками та деталі, зроблені в коді. Історія, монтаж, субтитри і звук, зведений під дію.</span></p>
+      <div class="tools"><i>Gemini</i><i>Kling</i><i>HappyWan</i><i>Python</i><i>Sound design</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/last_guest.mp4" poster="media/img/p_last_guest.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>THE LAST GUEST</h3>
+      <p><span class="en">A 38-second psychological thriller trailer. Two consistent characters, five image-to-video shots and four shots animated in code, each from a single still, including a camera flight around the hotel. Original score, sound design and a clock that ticks until 3:00.</span><span class="ua">38-секундний трейлер психологічного трилера. Два персонажі з єдиним образом, п’ять кадрів image-to-video і чотири, анімовані кодом (кожен з одного фото), зокрема обліт камери навколо готелю. Власна музика, саунд-дизайн і годинник, що цокає до 3:00.</span></p>
+      <div class="tools"><i>Gemini</i><i>Kling</i><i>ElevenLabs</i><i>Python</i><i>Sound design</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/mirrorbound.mp4" poster="media/img/p_mirrorbound.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>MIRRORBOUND</h3>
+      <p><span class="en">A 32-second fantasy series trailer. Character stills generated for consistency, animated image-to-video, three shots animated by me in code, plus voiceover, sound design and subtitles.</span><span class="ua">32-секундний трейлер фентезі-серіалу. Персонажі згенеровані з єдиним образом, кадри оживлені image-to-video, три кадри анімовані мною в коді, плюс озвучка, саунд-дизайн і субтитри.</span></p>
+      <div class="tools"><i>Gemini</i><i>Kling</i><i>ElevenLabs</i><i>Python</i><i>Sound design</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/wedding.mp4" poster="media/img/p_wedding.jpg" controls preload="none" playsinline></video><span class="tag">AI video</span></div>
+      <h3>The Wedding</h3>
+      <p><span class="en">A short-drama app ad: cold-open hook, slam words, a re-hook before the end and a “watch the full story” end card. Generated scenes, voiceover and kinetic subtitles.</span><span class="ua">Реклама застосунку коротких драм: хук із перших секунд, slam-слова, повторний хук і кінцева картка «дивись повну історію». Згенеровані сцени, озвучка, кінетичні субтитри.</span></p>
+      <div class="tools"><i>Kling</i><i>ElevenLabs</i><i>Whisper timing</i><i>Editing</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/amber.mp4" poster="media/img/p_amber.jpg" controls preload="none" playsinline loop></video><span class="tag">3D</span></div>
+      <h3>Amber — 3D product ad</h3>
+      <p><span class="en">A perfume bottle built and lit in Blender, scene written in code. A product ad with no studio shoot.</span><span class="ua">Флакон парфуму, змодельований і освітлений у Blender, сцена написана кодом. Реклама товару без студійної зйомки.</span></p>
+      <div class="tools"><i>Blender</i><i>Claude Code</i><i>Python</i></div></article>
+
+        <article class="vc"><div class="fr"><video src="media/junction_3frazy.mp4" poster="media/img/p_junction_3frazy.jpg" controls preload="none" playsinline></video><span class="tag">Reels</span></div>
+      <h3><span class="en">“3 phrases that drain your budget”</span><span class="ua">«3 фрази, що зливають бюджет»</span></h3>
+      <p><span class="en">An organic expert Reels in Ukrainian for the agency account: one idea per scene, big type, UI cards.</span><span class="ua">Органічний експертний Reels для акаунта агенції: одна думка на сцену, великий шрифт, UI-картки.</span></p>
+      <div class="tools"><i>Motion design</i><i>Script</i></div></article>
+
+    <article class="vc"><div class="fr"><video src="media/junction_organic.mp4" poster="media/img/p_junction_organic.jpg" controls preload="none" playsinline></video><span class="tag">Reels</span></div>
+      <h3><span class="en">Where clients get lost</span><span class="ua">Де губляться клієнти</span></h3>
+      <p><span class="en">Organic Reels: the three links where a business loses clients (creative, targeting, website), shown on UI mock-ups, ending with a comment CTA.</span><span class="ua">Органічний Reels: три ланки, де бізнес губить клієнтів (креатив, аудиторія, сайт), показані на UI-макетах, із закликом у коментарі.</span></p>
+      <div class="tools"><i>Motion design</i><i>Script</i></div></article>
+
+    <article class="vc big">
+      <div class="two">
+        <div class="fr"><video src="media/ada_3d.mp4" poster="media/img/p_ada_3d.jpg" controls preload="none" playsinline></video><span class="tag">3D + talking head</span></div>
+        <div class="fr"><video src="media/ada_reels.mp4" poster="media/img/p_ada_reels.jpg" controls preload="none" playsinline></video><span class="tag">Reels</span></div>
+      </div>
+      <h3><span class="en">Reels for a Turkish-language school</span><span class="ua">Reels для школи турецької мови</span></h3>
+      <p><span class="en">Made for @ada_turkce: scripts, montage with kinetic subtitles, and a case video that mixes a 3D character with the teacher’s own footage.</span><span class="ua">Для @ada_turkce: сценарії, монтаж з кінетичними субтитрами і кейс-відео, де 3D-персонаж поєднаний із відео викладачки.</span></p>
+      <div class="tools"><i>Script</i><i>Editing</i><i>3D</i></div></article>
+  </div>
+</div></section>
+
+<style>
+#static{background:var(--p)}
+.bg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.bg figure{margin:0}.bg img{border-radius:14px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.bg figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+.sub{font-size:22px;margin:54px 0 8px}.subp{color:var(--mut);margin:0 0 22px;max-width:40em}
+.cr{margin-bottom:34px}.cr h4{font:600 16px Inter;margin:0 0 12px}
+.sl{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.sl img{flex:none;width:min(62vw,250px);aspect-ratio:4/5;border-radius:12px;scroll-snap-align:start;object-fit:cover}
+.cr .nv{display:flex;gap:8px;margin-top:6px}.cr .nv button{width:44px;height:44px;border-radius:50%;border:1px solid var(--ln);background:var(--p2);color:var(--ink);font-size:18px;cursor:pointer}
+</style>
+<section class="band" id="static"><div class="in">
+  <div class="hd">
+    <h2><span class="en">Static ads</span><span class="ua">Статичні банери</span></h2>
+    <p><span class="en">Banners for six concept brands in two languages. The language switch at the top changes them too.</span><span class="ua">Банери для шести концепт-брендів двома мовами. Перемикач мови вгорі змінює і їх.</span></p>
+  </div>
+  <div class="bg" id="banners"></div>
+  
+</div></section>
+
+<style>
+#contact .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+#contact h2{font-size:clamp(30px,4vw,52px);max-width:14em}
+footer{padding:22px max(5vw,16px);color:var(--mut);font-size:13px;border-top:1px solid var(--ln)}
+</style>
+<section class="band" id="contact"><div class="in">
+  <h2><span class="en">Need an AI video? Let’s talk.</span><span class="ua">Потрібне AI-відео? Напишіть.</span></h2>
+  <div class="row">
+    <a class="btn" href="https://t.me/stan1sl0v">Telegram @stan1sl0v</a>
+    <a class="btn g" href="https://instagram.com/junction_agency">Instagram @junction_agency</a>
+  </div>
+</div></section>
+<footer><span class="en">Brands in the banners are concepts made for this portfolio.</span><span class="ua">Бренди на банерах — концепти, створені для портфоліо.</span></footer>
+
+<script>
+{
+const B=[['01_Lingora_language_app','Lingora','language app','мовний застосунок'],['02_Pulsefit_fitness_app','Pulsefit','fitness app','фітнес-застосунок'],['03_MellowBean_coffee_shop','Mellow Bean','coffee shop','кав’ярня'],['04_Brightpath_online_course','Brightpath','online course','онлайн-курс'],['05_Nordvik_clothing','Nordvik','clothing brand','бренд одягу'],['06_Calmly_meditation_app','Calmly','meditation app','застосунок для медитації']];
+const root=document.documentElement,bn=document.getElementById('banners');
+const draw=()=>{const ua=root.dataset.l==='ua';bn.innerHTML=B.map(b=>`<figure><img loading="lazy" src="media/img/b_${b[0]}${ua?'_UA':''}.jpg" alt="${b[1]} ad banner"><figcaption>${b[1]} · ${ua?b[3]:b[2]}</figcaption></figure>`).join('')};
+const set=l=>{root.dataset.l=l;root.lang=l==='ua'?'uk':'en';document.getElementById('lEn').setAttribute('aria-pressed',l==='en');document.getElementById('lUa').setAttribute('aria-pressed',l==='ua');draw();try{localStorage.setItem('pf-lang',l)}catch(e){}};
+document.getElementById('lEn').onclick=()=>set('en');document.getElementById('lUa').onclick=()=>set('ua');
+let l='en';try{l=localStorage.getItem('pf-lang')||'en'}catch(e){}
+set(l);
+document.querySelectorAll('.vc video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('.vc video').forEach(o=>o!==v&&o.pause())));
+}
+</script>
+</body>
+</html>
